@@ -3,6 +3,10 @@
     {
       "source": "/artikel/:slug",  
       "destination": "/artikel/:slug.html"  
+    },
+    {
+      "source": "/:slug",  
+      "destination": "/:slug.html"  
     }
   ]
 }
