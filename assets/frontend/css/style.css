@@ -1622,14 +1622,14 @@ button {
     font-size: 17px;
   }
 }
-.page-banner .page-banner-content ul.breadcrumb-link li:not(:last-child):after {
+/* .page-banner .page-banner-content ul.breadcrumb-link li:not(:last-child):after {
   display: inline-block;
   content: "";
   font-weight: 400;
   font-family: "Font Awesome 5 Pro";
   margin-left: 20px;
   margin-right: 13px;
-}
+} */
 .page-banner .page-banner-content ul.breadcrumb-link li.active {
   text-decoration: underline;
 }
@@ -5502,5 +5502,3 @@ ul.slick-dots li.slick-active {
   margin-bottom: 38px;
 }
 /*# sourceMappingURL=style.css.map */
-
-
